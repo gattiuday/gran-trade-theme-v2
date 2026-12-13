@@ -76,8 +76,9 @@
 
   var drawer = $("[data-gt-drawer]"), scrim = $("[data-gt-scrim]");
   function setDrawer(open) { if (drawer) drawer.hidden = !open; if (scrim) scrim.hidden = !open; }
-  var openSaved = $("[data-gt-open-saved]");
-  if (openSaved) openSaved.addEventListener("click", function () { paint(); setDrawer(true); });
+  $$("[data-gt-open-saved]").forEach(function (b) {
+    b.addEventListener("click", function () { paint(); setDrawer(true); });
+  });
   $$("[data-gt-close-drawer]").forEach(function (b) { b.addEventListener("click", function () { setDrawer(false); }); });
   if (scrim) scrim.addEventListener("click", function () { setDrawer(false); });
   document.addEventListener("keydown", function (e) { if (e.key === "Escape") setDrawer(false); });
@@ -127,16 +128,114 @@
   }
 
   /* Stone assistant: code loads only on first open, never on page load. */
-  var aiOpen = $("[data-gt-ai-open]");
-  if (aiOpen) aiOpen.addEventListener("click", function () {
+  $$("[data-gt-ai-open]").forEach(function (aiOpen) { aiOpen.addEventListener("click", function () {
     if (window.GT_AI) { window.GT_AI.toggle(); return; }
-    if (!cfg.aiScript || aiOpen.dataset.gtLoading) return;
-    aiOpen.dataset.gtLoading = "1";
+    if (!cfg.aiScript || document.body.dataset.gtAiLoading) return;
+    document.body.dataset.gtAiLoading = "1";
     var el = document.createElement("script");
     el.src = cfg.aiScript; el.defer = true;
     el.onload = function () { if (window.GT_AI) window.GT_AI.open(); };
     document.head.appendChild(el);
+  }); });
+
+  /* Header dropdowns: one at a time, close outside / on Escape. */
+  var dropdowns = $$("[data-gt-dropdown]");
+  dropdowns.forEach(function (d) {
+    d.addEventListener("toggle", function () {
+      if (d.open) dropdowns.forEach(function (x) { if (x !== d) x.open = false; });
+    });
   });
+  document.addEventListener("click", function (e) {
+    dropdowns.forEach(function (d) { if (d.open && !d.contains(e.target)) d.open = false; });
+  });
+  document.addEventListener("keydown", function (e) {
+    if (e.key === "Escape") dropdowns.forEach(function (d) { d.open = false; });
+  });
+
+  /* Cinematic hero. First photo only in the critical path; later Gran Trade
+     photos load when idle. Reduced motion, pause, hidden tab and focus all
+     stop it. Optional own-video replaces the stills only after load. */
+  var hero = $("[data-gt-hero]");
+  if (hero) {
+    var slides = $$("[data-gt-hero-slide]", hero), dots = $$("[data-gt-hero-dot]", hero),
+        caption = $("[data-gt-hero-caption]", hero), pauseBtn = $("[data-gt-hero-pause]", hero),
+        video = $("[data-gt-hero-video]", hero), current = 0, timer = null, paused = false,
+        reduced = window.matchMedia("(prefers-reduced-motion: reduce)").matches;
+    function loadSlide(i) {
+      var img = slides[i];
+      if (img && !img.src && img.dataset.gtSrc) img.src = img.dataset.gtSrc;
+    }
+    function show(i) {
+      current = (i + slides.length) % slides.length;
+      loadSlide(current); loadSlide((current + 1) % slides.length);
+      slides.forEach(function (img, n) { img.classList.toggle("gt-on", n === current); });
+      dots.forEach(function (d, n) { d.setAttribute("aria-current", n === current ? "true" : "false"); });
+      if (caption) caption.textContent = slides[current].dataset.gtHeroLabel || "";
+    }
+    function stop() { if (timer) { clearInterval(timer); timer = null; } }
+    function start() {
+      stop();
+      if (!paused && !reduced && !document.hidden && slides.length > 1 && !(video && video.classList.contains("gt-on"))) {
+        timer = setInterval(function () { show(current + 1); }, 6500);
+      }
+    }
+    dots.forEach(function (d, i) { d.addEventListener("click", function () { show(i); start(); }); });
+    if (pauseBtn) {
+      if (reduced) { paused = true; pauseBtn.textContent = "Play"; pauseBtn.setAttribute("aria-pressed", "true"); }
+      pauseBtn.addEventListener("click", function () {
+        paused = !paused;
+        pauseBtn.textContent = paused ? "Play" : "Pause";
+        pauseBtn.setAttribute("aria-pressed", paused ? "true" : "false");
+        if (video && video.src) { if (paused) video.pause(); else video.play().catch(function () {}); }
+        start();
+      });
+    }
+    hero.addEventListener("focusin", stop);
+    hero.addEventListener("focusout", start);
+    document.addEventListener("visibilitychange", start);
+    if (!reduced && slides.length > 1) {
+      var idle = window.requestIdleCallback || function (fn) { setTimeout(fn, 1200); };
+      idle(function () {
+        loadSlide(1);
+        if (video && video.dataset.gtHeroVideo && !(navigator.connection && navigator.connection.saveData)) {
+          video.src = video.dataset.gtHeroVideo;
+          video.addEventListener("canplay", function () {
+            video.classList.add("gt-on"); stop();
+            if (!paused) video.play().catch(function () {});
+          }, { once: true });
+        }
+        start();
+      });
+    }
+  }
+
+  /* New-arrivals rail arrows (native scroll-snap does the rest). */
+  var rail = $("[data-gt-rail]");
+  if (rail) {
+    var step = function () { return Math.max(280, rail.clientWidth * 0.8); };
+    var prev = $("[data-gt-rail-prev]"), next = $("[data-gt-rail-next]");
+    if (prev) prev.addEventListener("click", function () { rail.scrollBy({ left: -step(), behavior: "smooth" }); });
+    if (next) next.addEventListener("click", function () { rail.scrollBy({ left: step(), behavior: "smooth" }); });
+  }
+
+  /* Calculator code loads on first sight or first touch, never up front. */
+  var calc = $("[data-gt-calc]"), toolsLoaded = false;
+  function loadTools() {
+    if (toolsLoaded || !cfg.toolsScript) return;
+    toolsLoaded = true;
+    var el = document.createElement("script");
+    el.src = cfg.toolsScript; el.defer = true;
+    document.head.appendChild(el);
+  }
+  if (calc) {
+    calc.addEventListener("focusin", loadTools, { once: true });
+    calc.addEventListener("pointerdown", loadTools, { once: true });
+    if ("IntersectionObserver" in window) {
+      new IntersectionObserver(function (entries, obs) {
+        if (entries[0].isIntersecting) { loadTools(); obs.disconnect(); }
+      }, { rootMargin: "240px" }).observe(calc);
+    }
+  }
 
   paint();
 })();

@@ -4,25 +4,87 @@
 <meta charset="UTF-8" />
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
 <meta name="color-scheme" content="light" />
-<link rel="stylesheet" href="../assets/css/theme.css"></head>
+<title>Gran Trade Inc. — design preview</title>
+<meta name="robots" content="noindex" />
+<link rel="stylesheet" href="../assets/css/theme.css" /></head>
 <body class="gt-v2"><!-- Static design preview: sample cards only, not live catalog data. -->
 <a class="gt-skip" href="#gt-main">Skip to content</a>
 <div class="gt-topbar"><div class="gt-wrap gt-topbar-in">
 	<span>178 Commerce Road · Carlstadt, NJ 07072</span>
+	<span class="gt-topbar-note">Design preview · sample cards — live WordPress shows the real catalog</span>
 	<a href="tel:2014381888">(201) 438-1888</a>
 </div></div>
 <header class="gt-header"><div class="gt-wrap gt-header-in">
 	<a class="gt-logo" href="#" aria-label="Gran Trade Inc."><img src="../assets/images/logo.png" alt="Gran Trade Inc." width="703" height="113" decoding="async" /></a>	<nav class="gt-nav" id="gt-nav" aria-label="Main navigation">
+		<details class="gt-mega" data-gt-dropdown>
+			<summary>Materials</summary>
+			<div class="gt-mega-panel">
+				<div class="gt-mega-intro">
+					<p class="gt-eyebrow">Shop by material</p>
+					<p class="gt-mega-title">Eight families, one yard.</p>
+					<a class="gt-arrow" href="#">View every slab &rarr;</a>
+				</div>
+				<ul class="gt-mega-links">
+										<li><a href="#">
+						<strong>Gran Trade Quartz</strong>
+											</a></li>
+										<li><a href="#">
+						<strong>Granite</strong>
+											</a></li>
+										<li><a href="#">
+						<strong>Marble</strong>
+											</a></li>
+										<li><a href="#">
+						<strong>Monuments</strong>
+											</a></li>
+										<li><a href="#">
+						<strong>Quartzite</strong>
+											</a></li>
+										<li><a href="#">
+						<strong>Semi Precious Stone</strong>
+											</a></li>
+										<li><a href="#">
+						<strong>Soapstone</strong>
+											</a></li>
+										<li><a href="#">
+						<strong>Tiles</strong>
+											</a></li>
+									</ul>
+				<img class="gt-mega-img" src="../assets/images/stone-types/quartzite.webp" alt="" width="1200" height="896" loading="lazy" decoding="async" />
+			</div>
+		</details>
 		<ul class="gt-nav-links"><li><a href="#">Home</a></li><li><a href="#">About Us</a></li><li><a href="#">Collections</a></li><li><a href="#">Showroom</a></li><li><a href="#">Contact Us</a></li></ul>	</nav>
 	<div class="gt-header-actions">
+		<details class="gt-searchbox" data-gt-dropdown>
+			<summary aria-label="Search slabs">
+				<svg viewBox="0 0 24 24" width="19" height="19" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.8-3.8"/></svg>
+				<span class="gt-hide-mobile">Search</span>
+			</summary>
+			<div class="gt-search-panel"><div class="gt-wrap">
+				<form class="gt-hero-search gt-header-search" action="#" method="get" role="search">
+					<label class="gt-sr" for="gt-header-q">Search slabs</label>
+					<input id="gt-header-q" name="q" placeholder="Stone name, lot number or GT number…" />
+					<button class="gt-btn" type="submit">Search the yard</button>
+				</form>
+			</div></div>
+		</details>
 		<button type="button" class="gt-textbtn" data-gt-open-saved>Saved <span class="gt-count" data-gt-saved-count hidden>0</span></button>
 		<a class="gt-btn gt-btn-small gt-hide-mobile" href="#">Browse slabs</a>
 		<button type="button" class="gt-menu-btn" data-gt-menu aria-expanded="false" aria-controls="gt-nav" aria-label="Menu"><span></span><span></span><span></span></button>
 	</div>
 </div></header>
 <main id="gt-main">
-<section class="gt-hero">
-	<div class="gt-hero-media"><img src="../assets/images/stone-types/quartzite.webp" alt="" width="1200" height="896" fetchpriority="high" decoding="async" /></div>
+<section class="gt-hero" data-gt-hero>
+	<div class="gt-hero-media">
+				<img class="gt-hero-slide gt-on" data-gt-hero-slide data-gt-hero-label="Carlstadt slab yard"
+			src="../assets/images/stone-types/quartzite.webp" fetchpriority="high"			alt="" width="1600" height="1000" decoding="async" />
+				<img class="gt-hero-slide" data-gt-hero-slide data-gt-hero-label="Marble"
+			data-gt-src="../assets/images/stone-types/marble.webp"			alt="" width="1600" height="1000" decoding="async" />
+				<img class="gt-hero-slide" data-gt-hero-slide data-gt-hero-label="Granite"
+			data-gt-src="../assets/images/stone-types/granite.webp"			alt="" width="1600" height="1000" decoding="async" />
+				<img class="gt-hero-slide" data-gt-hero-slide data-gt-hero-label="Gran Trade Quartz"
+			data-gt-src="../assets/images/stone-types/quartz.webp"			alt="" width="1600" height="1000" decoding="async" />
+					</div>
 	<div class="gt-wrap gt-hero-in">
 		<p class="gt-eyebrow gt-eyebrow-light">Wholesale Warehouse &amp; Slab Display · Carlstadt, NJ</p>
 		<h1>The slab is the statement.</h1>
@@ -32,223 +94,362 @@
 			<input id="gt-hero-q" name="q" placeholder="Search stone, lot or GT number…" />
 			<button class="gt-btn" type="submit">Search</button>
 		</form>
-		<dl class="gt-metrics">
-			<div><dt>20+</dt><dd>Years importing stone</dd></div>
-			<div><dt>1,000+</dt><dd>Trade customers served</dd></div>
-			<div><dt>32</dt><dd>Slabs in the catalog</dd></div>		</dl>
+		<div class="gt-hero-foot">
+			<dl class="gt-metrics">
+				<div><dt>20+</dt><dd>Years importing stone</dd></div>
+				<div><dt>1,000+</dt><dd>Trade customers served</dd></div>
+				<div><dt>8</dt><dd>Stone families</dd></div>			</dl>
+			<div class="gt-hero-controls">
+				<span class="gt-hero-caption" data-gt-hero-caption>Carlstadt slab yard</span>
+				<span class="gt-hero-dots" role="group" aria-label="Hero photos">
+										<button type="button" data-gt-hero-dot="0" aria-label="Carlstadt slab yard" aria-current="true"></button>
+										<button type="button" data-gt-hero-dot="1" aria-label="Marble" aria-current="false"></button>
+										<button type="button" data-gt-hero-dot="2" aria-label="Granite" aria-current="false"></button>
+										<button type="button" data-gt-hero-dot="3" aria-label="Gran Trade Quartz" aria-current="false"></button>
+									</span>
+				<button type="button" class="gt-hero-pause" data-gt-hero-pause aria-pressed="false">Pause</button>
+			</div>
+		</div>
 	</div>
 </section>
 
 <section class="gt-section"><div class="gt-wrap">
 	<div class="gt-section-head">
-		<div><p class="gt-eyebrow">Collections</p>
+		<div><p class="gt-eyebrow">Shop by material</p>
 		<h2>Eight families, one yard</h2></div>
-		<a class="gt-arrow" href="#">View all slabs &rarr;</a>
+		<div class="gt-head-side">
+			<p class="gt-muted">Natural stone, engineered quartz, tile and monuments — photographed slab by slab in Carlstadt.</p>
+			<a class="gt-arrow" href="#">View all slabs &rarr;</a>
+		</div>
 	</div>
 	<div class="gt-family-grid">
 				<a class="gt-family" href="#">
 			<img src="../assets/images/stone-types/quartz.webp" alt="Gran Trade Quartz" width="1200" height="896" loading="lazy" decoding="async" />
 			<span class="gt-family-label"><strong>Gran Trade Quartz</strong>
-			<small>4 slabs</small></span>
+			<small>Explore material &rarr;</small></span>
 		</a>
 				<a class="gt-family" href="#">
 			<img src="../assets/images/stone-types/granite.webp" alt="Granite" width="1200" height="896" loading="lazy" decoding="async" />
 			<span class="gt-family-label"><strong>Granite</strong>
-			<small>4 slabs</small></span>
+			<small>Explore material &rarr;</small></span>
 		</a>
 				<a class="gt-family" href="#">
 			<img src="../assets/images/stone-types/marble.webp" alt="Marble" width="1200" height="896" loading="lazy" decoding="async" />
 			<span class="gt-family-label"><strong>Marble</strong>
-			<small>4 slabs</small></span>
+			<small>Explore material &rarr;</small></span>
 		</a>
 				<a class="gt-family" href="#">
 			<img src="../assets/images/stone-types/monuments.webp" alt="Monuments" width="1200" height="896" loading="lazy" decoding="async" />
 			<span class="gt-family-label"><strong>Monuments</strong>
-			<small>4 slabs</small></span>
+			<small>Explore material &rarr;</small></span>
 		</a>
 				<a class="gt-family" href="#">
 			<img src="../assets/images/stone-types/quartzite.webp" alt="Quartzite" width="1200" height="896" loading="lazy" decoding="async" />
 			<span class="gt-family-label"><strong>Quartzite</strong>
-			<small>4 slabs</small></span>
+			<small>Explore material &rarr;</small></span>
 		</a>
 				<a class="gt-family" href="#">
 			<img src="../assets/images/stone-types/semi-precious.webp" alt="Semi Precious Stone" width="1200" height="896" loading="lazy" decoding="async" />
 			<span class="gt-family-label"><strong>Semi Precious Stone</strong>
-			<small>4 slabs</small></span>
+			<small>Explore material &rarr;</small></span>
 		</a>
 				<a class="gt-family" href="#">
 			<img src="../assets/images/stone-types/soapstone.webp" alt="Soapstone" width="1200" height="896" loading="lazy" decoding="async" />
 			<span class="gt-family-label"><strong>Soapstone</strong>
-			<small>4 slabs</small></span>
+			<small>Explore material &rarr;</small></span>
 		</a>
 				<a class="gt-family" href="#">
 			<img src="../assets/images/stone-types/tile.webp" alt="Tiles" width="1200" height="896" loading="lazy" decoding="async" />
 			<span class="gt-family-label"><strong>Tiles</strong>
-			<small>4 slabs</small></span>
+			<small>Explore material &rarr;</small></span>
 		</a>
 			</div>
 </div></section>
 
-<section class="gt-section gt-section-soft"><div class="gt-wrap">
+<section class="gt-section gt-section-soft gt-arrivals"><div class="gt-wrap">
 	<div class="gt-section-head">
 		<div><p class="gt-eyebrow">Just in</p>
-		<h2>Latest slabs</h2></div>
-		<a class="gt-arrow" href="#">Newest first &rarr;</a>
+		<h2>New to the yard</h2></div>
+		<div class="gt-rail-nav">
+			<button type="button" data-gt-rail-prev aria-label="Previous slabs">&larr;</button>
+			<button type="button" data-gt-rail-next aria-label="Next slabs">&rarr;</button>
+			<a class="gt-arrow" href="#">Newest first &rarr;</a>
+		</div>
 	</div>
-	<div class="gt-grid">	<article class="gt-card">
+	<div class="gt-rail" data-gt-rail tabindex="0" aria-label="Latest slabs">
+			<article class="gt-card">
 		<a class="gt-card-media" href="#">
-			<img src="../assets/images/stone-types/quartz.webp" alt="Quartz Sample 0" width="1200" height="896"
-				loading="lazy" decoding="async" />
+			<img src="../assets/images/stone-types/quartz.webp" alt="Gran Trade Quartz — sample slab"
+				width="1200" height="896" loading="lazy" decoding="async" />
 			<span class="gt-badge">New arrival</span>		</a>
 		<div class="gt-card-body">
 			<p class="gt-eyebrow">Gran Trade Quartz · GT-1000</p>
-			<h3 class="gt-card-title"><a href="#">Quartz Sample 0</a></h3>
+			<h3 class="gt-card-title"><a href="#">Gran Trade Quartz — sample slab</a></h3>
 			<p class="gt-card-meta">3 cm · Polished · Lot 8500</p>			<div class="gt-card-actions">
 				<button type="button" class="gt-chip" data-gt-save="quartz-0" aria-pressed="false">Save</button>
 				<button type="button" class="gt-chip" data-gt-compare="quartz-0" aria-pressed="false">Compare</button>
 			</div>
 		</div>
-		<script type="application/json" data-gt-stone>{"id":"quartz-0","postId":1,"name":"Quartz Sample 0","category":"quartz","categoryLabel":"Gran Trade Quartz","gtNumber":"GT-1000","lotNumber":"8500","thickness":"3 cm","size":"126 x 74","finish":"Polished","origin":"","application":"","colors":["black"],"tags":[],"description":"","image1":"https:\/\/example.test\/wp-content\/themes\/gran-trade-theme-v2\/assets\/images\/stone-types\/quartz.jpg","image2":"","permalink":"https:\/\/example.test\/stone\/quartz-0\/","date":"2026-12-13T16:35:26+00:00","inStock":true}</script>
+		<script type="application/json" data-gt-stone>{"id":"quartz-0","name":"Gran Trade Quartz — sample slab","categoryLabel":"Gran Trade Quartz","gtNumber":"GT-1000","lotNumber":"8500","thickness":"3 cm","size":"126 x 74","finish":"Polished","origin":"","image1":"..\/assets\/images\/stone-types\/quartz.webp","permalink":"#"}</script>
 	</article>
 		<article class="gt-card">
 		<a class="gt-card-media" href="#">
-			<img src="../assets/images/stone-types/granite.webp" alt="Granite Sample 0" width="1200" height="896"
-				loading="lazy" decoding="async" />
+			<img src="../assets/images/stone-types/granite.webp" alt="Granite — sample slab"
+				width="1200" height="896" loading="lazy" decoding="async" />
 			<span class="gt-badge">New arrival</span>		</a>
 		<div class="gt-card-body">
 			<p class="gt-eyebrow">Granite</p>
-			<h3 class="gt-card-title"><a href="#">Granite Sample 0</a></h3>
+			<h3 class="gt-card-title"><a href="#">Granite — sample slab</a></h3>
 			<p class="gt-card-meta">3 cm · Polished · Lot 8510</p>			<div class="gt-card-actions">
 				<button type="button" class="gt-chip" data-gt-save="granite-0" aria-pressed="false">Save</button>
 				<button type="button" class="gt-chip" data-gt-compare="granite-0" aria-pressed="false">Compare</button>
 			</div>
 		</div>
-		<script type="application/json" data-gt-stone>{"id":"granite-0","postId":11,"name":"Granite Sample 0","category":"granite","categoryLabel":"Granite","gtNumber":"","lotNumber":"8510","thickness":"3 cm","size":"126 x 74","finish":"Polished","origin":"","application":"","colors":["black"],"tags":[],"description":"","image1":"https:\/\/example.test\/wp-content\/themes\/gran-trade-theme-v2\/assets\/images\/stone-types\/granite.jpg","image2":"","permalink":"https:\/\/example.test\/stone\/granite-0\/","date":"2026-12-13T16:35:26+00:00","inStock":true}</script>
+		<script type="application/json" data-gt-stone>{"id":"granite-0","name":"Granite — sample slab","categoryLabel":"Granite","gtNumber":"","lotNumber":"8510","thickness":"3 cm","size":"126 x 74","finish":"Polished","origin":"","image1":"..\/assets\/images\/stone-types\/granite.webp","permalink":"#"}</script>
 	</article>
 		<article class="gt-card">
 		<a class="gt-card-media" href="#">
-			<img src="../assets/images/stone-types/marble.webp" alt="Marble Sample 0" width="1200" height="896"
-				loading="lazy" decoding="async" />
+			<img src="../assets/images/stone-types/marble.webp" alt="Marble — sample slab"
+				width="1200" height="896" loading="lazy" decoding="async" />
 			<span class="gt-badge">New arrival</span>		</a>
 		<div class="gt-card-body">
 			<p class="gt-eyebrow">Marble</p>
-			<h3 class="gt-card-title"><a href="#">Marble Sample 0</a></h3>
+			<h3 class="gt-card-title"><a href="#">Marble — sample slab</a></h3>
 			<p class="gt-card-meta">3 cm · Polished · Lot 8520</p>			<div class="gt-card-actions">
 				<button type="button" class="gt-chip" data-gt-save="marble-0" aria-pressed="false">Save</button>
 				<button type="button" class="gt-chip" data-gt-compare="marble-0" aria-pressed="false">Compare</button>
 			</div>
 		</div>
-		<script type="application/json" data-gt-stone>{"id":"marble-0","postId":21,"name":"Marble Sample 0","category":"marble","categoryLabel":"Marble","gtNumber":"","lotNumber":"8520","thickness":"3 cm","size":"126 x 74","finish":"Polished","origin":"","application":"","colors":["black"],"tags":[],"description":"","image1":"https:\/\/example.test\/wp-content\/themes\/gran-trade-theme-v2\/assets\/images\/stone-types\/marble.jpg","image2":"","permalink":"https:\/\/example.test\/stone\/marble-0\/","date":"2026-12-13T16:35:26+00:00","inStock":true}</script>
+		<script type="application/json" data-gt-stone>{"id":"marble-0","name":"Marble — sample slab","categoryLabel":"Marble","gtNumber":"","lotNumber":"8520","thickness":"3 cm","size":"126 x 74","finish":"Polished","origin":"","image1":"..\/assets\/images\/stone-types\/marble.webp","permalink":"#"}</script>
 	</article>
 		<article class="gt-card">
 		<a class="gt-card-media" href="#">
-			<img src="../assets/images/stone-types/monuments.webp" alt="Monuments Sample 0" width="1200" height="896"
-				loading="lazy" decoding="async" />
+			<img src="../assets/images/stone-types/monuments.webp" alt="Monuments — sample slab"
+				width="1200" height="896" loading="lazy" decoding="async" />
 			<span class="gt-badge">New arrival</span>		</a>
 		<div class="gt-card-body">
 			<p class="gt-eyebrow">Monuments</p>
-			<h3 class="gt-card-title"><a href="#">Monuments Sample 0</a></h3>
+			<h3 class="gt-card-title"><a href="#">Monuments — sample slab</a></h3>
 			<p class="gt-card-meta">3 cm · Polished · Lot 8530</p>			<div class="gt-card-actions">
 				<button type="button" class="gt-chip" data-gt-save="monuments-0" aria-pressed="false">Save</button>
 				<button type="button" class="gt-chip" data-gt-compare="monuments-0" aria-pressed="false">Compare</button>
 			</div>
 		</div>
-		<script type="application/json" data-gt-stone>{"id":"monuments-0","postId":31,"name":"Monuments Sample 0","category":"monuments","categoryLabel":"Monuments","gtNumber":"","lotNumber":"8530","thickness":"3 cm","size":"126 x 74","finish":"Polished","origin":"","application":"","colors":["black"],"tags":[],"description":"","image1":"https:\/\/example.test\/wp-content\/themes\/gran-trade-theme-v2\/assets\/images\/stone-types\/monuments.jpg","image2":"","permalink":"https:\/\/example.test\/stone\/monuments-0\/","date":"2026-12-13T16:35:26+00:00","inStock":true}</script>
+		<script type="application/json" data-gt-stone>{"id":"monuments-0","name":"Monuments — sample slab","categoryLabel":"Monuments","gtNumber":"","lotNumber":"8530","thickness":"3 cm","size":"126 x 74","finish":"Polished","origin":"","image1":"..\/assets\/images\/stone-types\/monuments.webp","permalink":"#"}</script>
 	</article>
 		<article class="gt-card">
 		<a class="gt-card-media" href="#">
-			<img src="../assets/images/stone-types/quartzite.webp" alt="Quartzite Sample 0" width="1200" height="896"
-				loading="lazy" decoding="async" />
+			<img src="../assets/images/stone-types/quartzite.webp" alt="Quartzite — sample slab"
+				width="1200" height="896" loading="lazy" decoding="async" />
 			<span class="gt-badge">New arrival</span>		</a>
 		<div class="gt-card-body">
 			<p class="gt-eyebrow">Quartzite</p>
-			<h3 class="gt-card-title"><a href="#">Quartzite Sample 0</a></h3>
+			<h3 class="gt-card-title"><a href="#">Quartzite — sample slab</a></h3>
 			<p class="gt-card-meta">3 cm · Polished · Lot 8540</p>			<div class="gt-card-actions">
 				<button type="button" class="gt-chip" data-gt-save="quartzite-0" aria-pressed="false">Save</button>
 				<button type="button" class="gt-chip" data-gt-compare="quartzite-0" aria-pressed="false">Compare</button>
 			</div>
 		</div>
-		<script type="application/json" data-gt-stone>{"id":"quartzite-0","postId":41,"name":"Quartzite Sample 0","category":"quartzite","categoryLabel":"Quartzite","gtNumber":"","lotNumber":"8540","thickness":"3 cm","size":"126 x 74","finish":"Polished","origin":"","application":"","colors":["black"],"tags":[],"description":"","image1":"https:\/\/example.test\/wp-content\/themes\/gran-trade-theme-v2\/assets\/images\/stone-types\/quartzite.jpg","image2":"","permalink":"https:\/\/example.test\/stone\/quartzite-0\/","date":"2026-12-13T16:35:26+00:00","inStock":true}</script>
+		<script type="application/json" data-gt-stone>{"id":"quartzite-0","name":"Quartzite — sample slab","categoryLabel":"Quartzite","gtNumber":"","lotNumber":"8540","thickness":"3 cm","size":"126 x 74","finish":"Polished","origin":"","image1":"..\/assets\/images\/stone-types\/quartzite.webp","permalink":"#"}</script>
 	</article>
 		<article class="gt-card">
 		<a class="gt-card-media" href="#">
-			<img src="../assets/images/stone-types/semi-precious.webp" alt="Semi Sample 0" width="1200" height="896"
-				loading="lazy" decoding="async" />
+			<img src="../assets/images/stone-types/semi-precious.webp" alt="Semi Precious Stone — sample slab"
+				width="1200" height="896" loading="lazy" decoding="async" />
 			<span class="gt-badge">New arrival</span>		</a>
 		<div class="gt-card-body">
 			<p class="gt-eyebrow">Semi Precious Stone</p>
-			<h3 class="gt-card-title"><a href="#">Semi Sample 0</a></h3>
+			<h3 class="gt-card-title"><a href="#">Semi Precious Stone — sample slab</a></h3>
 			<p class="gt-card-meta">3 cm · Polished · Lot 8550</p>			<div class="gt-card-actions">
 				<button type="button" class="gt-chip" data-gt-save="semi-0" aria-pressed="false">Save</button>
 				<button type="button" class="gt-chip" data-gt-compare="semi-0" aria-pressed="false">Compare</button>
 			</div>
 		</div>
-		<script type="application/json" data-gt-stone>{"id":"semi-0","postId":51,"name":"Semi Sample 0","category":"semi","categoryLabel":"Semi Precious Stone","gtNumber":"","lotNumber":"8550","thickness":"3 cm","size":"126 x 74","finish":"Polished","origin":"","application":"","colors":["black"],"tags":[],"description":"","image1":"https:\/\/example.test\/wp-content\/themes\/gran-trade-theme-v2\/assets\/images\/stone-types\/semi-precious.jpg","image2":"","permalink":"https:\/\/example.test\/stone\/semi-0\/","date":"2026-12-13T16:35:26+00:00","inStock":true}</script>
+		<script type="application/json" data-gt-stone>{"id":"semi-0","name":"Semi Precious Stone — sample slab","categoryLabel":"Semi Precious Stone","gtNumber":"","lotNumber":"8550","thickness":"3 cm","size":"126 x 74","finish":"Polished","origin":"","image1":"..\/assets\/images\/stone-types\/semi-precious.webp","permalink":"#"}</script>
 	</article>
 		<article class="gt-card">
 		<a class="gt-card-media" href="#">
-			<img src="../assets/images/stone-types/soapstone.webp" alt="Soapstone Sample 0" width="1200" height="896"
-				loading="lazy" decoding="async" />
+			<img src="../assets/images/stone-types/soapstone.webp" alt="Soapstone — sample slab"
+				width="1200" height="896" loading="lazy" decoding="async" />
 			<span class="gt-badge">New arrival</span>		</a>
 		<div class="gt-card-body">
 			<p class="gt-eyebrow">Soapstone</p>
-			<h3 class="gt-card-title"><a href="#">Soapstone Sample 0</a></h3>
+			<h3 class="gt-card-title"><a href="#">Soapstone — sample slab</a></h3>
 			<p class="gt-card-meta">3 cm · Polished · Lot 8560</p>			<div class="gt-card-actions">
 				<button type="button" class="gt-chip" data-gt-save="soapstone-0" aria-pressed="false">Save</button>
 				<button type="button" class="gt-chip" data-gt-compare="soapstone-0" aria-pressed="false">Compare</button>
 			</div>
 		</div>
-		<script type="application/json" data-gt-stone>{"id":"soapstone-0","postId":61,"name":"Soapstone Sample 0","category":"soapstone","categoryLabel":"Soapstone","gtNumber":"","lotNumber":"8560","thickness":"3 cm","size":"126 x 74","finish":"Polished","origin":"","application":"","colors":["black"],"tags":[],"description":"","image1":"https:\/\/example.test\/wp-content\/themes\/gran-trade-theme-v2\/assets\/images\/stone-types\/soapstone.jpg","image2":"","permalink":"https:\/\/example.test\/stone\/soapstone-0\/","date":"2026-12-13T16:35:26+00:00","inStock":true}</script>
+		<script type="application/json" data-gt-stone>{"id":"soapstone-0","name":"Soapstone — sample slab","categoryLabel":"Soapstone","gtNumber":"","lotNumber":"8560","thickness":"3 cm","size":"126 x 74","finish":"Polished","origin":"","image1":"..\/assets\/images\/stone-types\/soapstone.webp","permalink":"#"}</script>
 	</article>
 		<article class="gt-card">
 		<a class="gt-card-media" href="#">
-			<img src="../assets/images/stone-types/tile.webp" alt="Tile Sample 0" width="1200" height="896"
-				loading="lazy" decoding="async" />
+			<img src="../assets/images/stone-types/tile.webp" alt="Tiles — sample slab"
+				width="1200" height="896" loading="lazy" decoding="async" />
 			<span class="gt-badge">New arrival</span>		</a>
 		<div class="gt-card-body">
 			<p class="gt-eyebrow">Tiles</p>
-			<h3 class="gt-card-title"><a href="#">Tile Sample 0</a></h3>
+			<h3 class="gt-card-title"><a href="#">Tiles — sample slab</a></h3>
 			<p class="gt-card-meta">3 cm · Polished · Lot 8570</p>			<div class="gt-card-actions">
 				<button type="button" class="gt-chip" data-gt-save="tile-0" aria-pressed="false">Save</button>
 				<button type="button" class="gt-chip" data-gt-compare="tile-0" aria-pressed="false">Compare</button>
 			</div>
 		</div>
-		<script type="application/json" data-gt-stone>{"id":"tile-0","postId":71,"name":"Tile Sample 0","category":"tile","categoryLabel":"Tiles","gtNumber":"","lotNumber":"8570","thickness":"3 cm","size":"126 x 74","finish":"Polished","origin":"","application":"","colors":["black"],"tags":[],"description":"","image1":"https:\/\/example.test\/wp-content\/themes\/gran-trade-theme-v2\/assets\/images\/stone-types\/tile.jpg","image2":"","permalink":"https:\/\/example.test\/stone\/tile-0\/","date":"2026-12-13T16:35:26+00:00","inStock":true}</script>
+		<script type="application/json" data-gt-stone>{"id":"tile-0","name":"Tiles — sample slab","categoryLabel":"Tiles","gtNumber":"","lotNumber":"8570","thickness":"3 cm","size":"126 x 74","finish":"Polished","origin":"","image1":"..\/assets\/images\/stone-types\/tile.webp","permalink":"#"}</script>
 	</article>
+		<article class="gt-card">
+		<a class="gt-card-media" href="#">
+			<img src="../assets/images/stone-types/quartz.webp" alt="Gran Trade Quartz — sample slab"
+				width="1200" height="896" loading="lazy" decoding="async" />
+			<span class="gt-badge">New arrival</span>		</a>
+		<div class="gt-card-body">
+			<p class="gt-eyebrow">Gran Trade Quartz · GT-1001</p>
+			<h3 class="gt-card-title"><a href="#">Gran Trade Quartz — sample slab</a></h3>
+			<p class="gt-card-meta">2 cm · Honed · Lot 8501</p>			<div class="gt-card-actions">
+				<button type="button" class="gt-chip" data-gt-save="quartz-1" aria-pressed="false">Save</button>
+				<button type="button" class="gt-chip" data-gt-compare="quartz-1" aria-pressed="false">Compare</button>
+			</div>
+		</div>
+		<script type="application/json" data-gt-stone>{"id":"quartz-1","name":"Gran Trade Quartz — sample slab","categoryLabel":"Gran Trade Quartz","gtNumber":"GT-1001","lotNumber":"8501","thickness":"2 cm","size":"126 x 74","finish":"Honed","origin":"","image1":"..\/assets\/images\/stone-types\/quartz.webp","permalink":"#"}</script>
+	</article>
+		<article class="gt-card">
+		<a class="gt-card-media" href="#">
+			<img src="../assets/images/stone-types/granite.webp" alt="Granite — sample slab"
+				width="1200" height="896" loading="lazy" decoding="async" />
+			<span class="gt-badge">New arrival</span>		</a>
+		<div class="gt-card-body">
+			<p class="gt-eyebrow">Granite</p>
+			<h3 class="gt-card-title"><a href="#">Granite — sample slab</a></h3>
+			<p class="gt-card-meta">2 cm · Honed · Lot 8511</p>			<div class="gt-card-actions">
+				<button type="button" class="gt-chip" data-gt-save="granite-1" aria-pressed="false">Save</button>
+				<button type="button" class="gt-chip" data-gt-compare="granite-1" aria-pressed="false">Compare</button>
+			</div>
+		</div>
+		<script type="application/json" data-gt-stone>{"id":"granite-1","name":"Granite — sample slab","categoryLabel":"Granite","gtNumber":"","lotNumber":"8511","thickness":"2 cm","size":"126 x 74","finish":"Honed","origin":"","image1":"..\/assets\/images\/stone-types\/granite.webp","permalink":"#"}</script>
+	</article>
+		</div>
+</div></section>
+
+<section class="gt-section"><div class="gt-wrap">
+	<div class="gt-section-head">
+		<div><p class="gt-eyebrow">Curated from the catalog</p>
+		<h2>Start with a finish</h2></div>
+		<a class="gt-arrow" href="#">All collections &rarr;</a>
 	</div>
+	<div class="gt-edit-grid">
+				<a class="gt-edit" href="#">
+			<img src="../assets/images/stone-types/quartz.webp" alt="" width="1200" height="896" loading="lazy" decoding="async" />
+			<span class="gt-edit-label">
+				<small>Sample edit</small>
+				<strong>The polished edit</strong>
+				<em>High-shine surfaces, recorded finish by finish.</em>
+			</span>
+		</a>
+				<a class="gt-edit" href="#">
+			<img src="../assets/images/stone-types/quartz.webp" alt="" width="1200" height="896" loading="lazy" decoding="async" />
+			<span class="gt-edit-label">
+				<small>Sample edit</small>
+				<strong>Three-centimetre stone</strong>
+				<em>Full-thickness slabs for counters and islands.</em>
+			</span>
+		</a>
+				<a class="gt-edit" href="#">
+			<img src="../assets/images/stone-types/quartz.webp" alt="" width="1200" height="896" loading="lazy" decoding="async" />
+			<span class="gt-edit-label">
+				<small>Sample edit</small>
+				<strong>Quiet, honed stone</strong>
+				<em>Matte finishes with a softer hand.</em>
+			</span>
+		</a>
+			</div>
+</div></section>
+
+<section class="gt-section gt-tools" id="gt-tools"><div class="gt-wrap">
+	<div class="gt-section-head">
+		<div><p class="gt-eyebrow gt-eyebrow-light">Design tools</p>
+		<h2>Plan the stone before the crane</h2></div>
+		<p class="gt-tools-lead">Original Gran Trade tools, grounded in the live catalog. No invented prices or stock — the yard team confirms both.</p>
+	</div>
+	<div class="gt-tool-grid">
+		<button type="button" class="gt-tool" data-gt-ai-open>
+			<span class="gt-tool-num">01</span><strong>Stone assistant</strong>
+			<em>Ask by family, colour, finish or lot number.</em><small>Ask now &rarr;</small>
+		</button>
+		<a class="gt-tool" href="#">
+			<span class="gt-tool-num">02</span><strong>Compare slabs</strong>
+			<em>Put up to four slabs side by side, lot by lot.</em><small>Browse and compare &rarr;</small>
+		</a>
+		<button type="button" class="gt-tool" data-gt-open-saved>
+			<span class="gt-tool-num">03</span><strong>Project board</strong>
+			<em>Saved slabs in one list, one inquiry.</em><small>Open your board &rarr;</small>
+		</button>
+		<a class="gt-tool" href="#">
+			<span class="gt-tool-num">04</span><strong>Samples &amp; holds</strong>
+			<em>Request a sample or ask the team to hold a lot.</em><small>Send a request &rarr;</small>
+		</a>
+	</div>
+	<form class="gt-calc" data-gt-calc>
+		<div class="gt-calc-copy">
+			<p class="gt-eyebrow gt-eyebrow-light">Slab calculator</p>
+			<h3>How much stone does the job need?</h3>
+			<p>Enter the finished piece in inches. Add a slab size and we estimate whole slabs, waste included.</p>
+		</div>
+		<div class="gt-calc-fields">
+			<label>Piece length (in)<input name="length" type="number" min="1" step="0.25" inputmode="decimal" placeholder="96" /></label>
+			<label>Piece width (in)<input name="width" type="number" min="1" step="0.25" inputmode="decimal" placeholder="42" /></label>
+			<label>Pieces<input name="pieces" type="number" min="1" step="1" inputmode="numeric" value="1" /></label>
+			<label>Waste %<input name="waste" type="number" min="0" max="100" step="1" inputmode="numeric" value="15" /></label>
+			<label>Slab length (in)<input name="slabLength" type="number" min="1" step="0.25" inputmode="decimal" placeholder="126" /></label>
+			<label>Slab width (in)<input name="slabWidth" type="number" min="1" step="0.25" inputmode="decimal" placeholder="74" /></label>
+		</div>
+		<output class="gt-calc-out" data-gt-calc-out aria-live="polite">
+			<strong>—</strong><span>Square feet, waste included</span>
+		</output>
+	</form>
 </div></section>
 
 <section class="gt-section"><div class="gt-wrap gt-split">
 	<div>
-		<p class="gt-eyebrow">For the trade</p>
+		<p class="gt-eyebrow">For fabricators &amp; the trade</p>
 		<h2>Choose the actual slab, not a sample of it</h2>
 		<p class="gt-muted">Every catalog photo is the slab itself, with its lot number, thickness and finish where recorded. Save slabs, compare up to four, then send one inquiry — the yard team confirms availability, samples and holds.</p>
-		<ul class="gt-ticks">
-			<li>Full-size slab photography</li>
-			<li>Lot and GT numbers on every inquiry</li>
-			<li>Stone assistant grounded in the live catalog</li>
-		</ul>
-		<a class="gt-btn" href="#">Ask about a slab</a>
+		<ol class="gt-steps">
+			<li><span>01</span><div><strong>Find the lot</strong><p>Search the full catalog by name, family, finish or lot number.</p></div></li>
+			<li><span>02</span><div><strong>Send one inquiry</strong><p>Lot and GT numbers travel with every request, sample or hold.</p></div></li>
+			<li><span>03</span><div><strong>See it in Carlstadt</strong><p>Walk the warehouse and inspect the slab before fabrication.</p></div></li>
+		</ol>
+		<div class="gt-actions">
+			<a class="gt-btn" href="#">Trade account inquiry</a>
+			<a class="gt-btn gt-btn-ghost-dark" href="#">Request a sample</a>
+		</div>
 	</div>
-	<img class="gt-split-img" src="../assets/images/stone-types/marble.webp" alt="" loading="lazy" decoding="async" />
+	<figure class="gt-split-figure">
+		<img class="gt-split-img" src="../assets/images/stone-types/marble.webp" alt="" width="1200" height="896" loading="lazy" decoding="async" />
+		<figcaption>Full-size slab photography · lot numbers where recorded</figcaption>
+	</figure>
 </div></section>
 
-<section class="gt-yard"><div class="gt-wrap gt-yard-in">
-	<div>
-		<p class="gt-eyebrow gt-eyebrow-light">178 Commerce Road · Carlstadt, NJ 07072</p>
-		<h2>Come walk the slab yard</h2>
-		<p>Monday–Friday: 8:00 AM – 6:00 PM · Saturday: 9:00 AM – 2:00 PM · Sunday: 10:00 AM – 2:00 PM</p>
+<section class="gt-yard">
+	<img class="gt-yard-img" src="../assets/images/stone-types/granite.webp" alt="" width="1600" height="900" loading="lazy" decoding="async" />
+	<div class="gt-wrap gt-yard-in">
+		<div>
+			<p class="gt-eyebrow gt-eyebrow-light">178 Commerce Road · Carlstadt, NJ 07072</p>
+			<h2>Come walk the slab yard</h2>
+			<p class="gt-yard-hours">Monday–Friday: 8:00 AM – 6:00 PM · Saturday: 9:00 AM – 2:00 PM · Sunday: 10:00 AM – 2:00 PM</p>
+			<p>One warehouse, eight stone families. Schedule crane staging for a client visit, or simply walk in during yard hours.</p>
+		</div>
+		<div class="gt-yard-actions">
+			<a class="gt-btn" href="#">Schedule a visit</a>
+			<a class="gt-btn gt-btn-ghost" href="tel:2014381888">(201) 438-1888</a>
+			<a class="gt-arrow gt-yard-link" href="#">Showroom &amp; yard &rarr;</a>
+		</div>
 	</div>
-	<div class="gt-yard-actions">
-		<a class="gt-btn" href="tel:2014381888">(201) 438-1888</a>
-		<a class="gt-btn gt-btn-ghost" href="#">Plan a visit</a>
-	</div>
-</div></section>
+</section>
 </main>
 <footer class="gt-footer"><div class="gt-wrap">
 	<div class="gt-footer-grid">
 		<div>
-			<a class="gt-logo" href="#" aria-label="Gran Trade Inc."><img src="../assets/images/logo.png" alt="Gran Trade Inc." width="703" height="113" decoding="async" /></a>			<p class="gt-muted">Wholesale natural and engineered stone slabs, tile and monuments, stocked in Carlstadt, New Jersey.</p>
+			<a class="gt-logo" href="#" aria-label="Gran Trade Inc."><img src="../assets/images/logo.png" alt="Gran Trade Inc." /></a>			<p class="gt-muted">Wholesale natural and engineered stone slabs, tile and monuments, stocked in Carlstadt, New Jersey.</p>
 			<div class="social-links-row" aria-label="Social profiles"><a href="https://www.facebook.com/grantradeinc/" target="_blank" rel="noopener noreferrer" class="social-link-pill"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M13.5 22v-8h2.7l.4-3h-3.1V9.1c0-.9.3-1.5 1.6-1.5h1.6V4.9c-.3 0-1.3-.1-2.4-.1-2.4 0-4 1.5-4 4.1V11H7.7v3h2.6v8h3.2z"/></svg><span>Facebook</span></a><a href="https://www.houzz.com/hznb/professionals/building-supplies/gran-trade-inc-pfvwus-pf~1639963827" target="_blank" rel="noopener noreferrer" class="social-link-pill"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12.3 3L5 7.2V21h5.2v-5.7h3.6V21H19v-8.8L12.3 3z"/></svg><span>Houzz</span></a><a href="https://www.instagram.com/grantradeinc/?hl=en" target="_blank" rel="noopener noreferrer" class="social-link-pill"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.5" cy="6.5" r="1" fill="currentColor" stroke="none"/></svg><span>Instagram</span></a><a href="https://www.yelp.com/biz/gran-trade-carlstadt-5?osq=Gran+Trade" target="_blank" rel="noopener noreferrer" class="social-link-pill"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M11.1 2.2c-.5 0-.9.4-.9.9v6.2c0 .6.6 1 1.1.8l1.6-.6c.5-.2.7-.8.5-1.3l-1.5-5.3c-.1-.4-.4-.7-.8-.7zm-1.9 9.7l-5.3-1.4c-.5-.1-1 .3-.9.9l.4 2c.1.4.4.7.8.8l4.9 1.1c.6.1 1.1-.4 1-1l-.2-1.6c-.1-.4-.4-.7-.7-.8zm4.2.5c-.5.2-.7.8-.4 1.3l2.6 4.4c.3.4.8.5 1.2.2l1.6-1.2c.3-.3.4-.8.2-1.2l-3-4.1c-.3-.4-.9-.5-1.3-.3l-.9.9zm-3.6 3.2l-3.7 3.7c-.4.4-.3 1 .1 1.3l1.7 1c.4.2.9.1 1.2-.2l2.9-3.9c.3-.5.1-1.1-.4-1.4l-1.1-.6c-.3-.1-.5-.1-.7.1zm5-3.8c.5 0 1 .4 1 .9l-.2 2.1c0 .4-.4.8-.8.8l-5.3.2c-.6 0-1-.6-.8-1.1l.6-1.4c.1-.4.5-.6.9-.7l4.6-.8z"/></svg><span>Yelp</span></a></div>		</div>
 		<nav aria-label="Explore"><h3>Explore</h3>
 			<ul class="gt-footer-links"><li><a href="#">Home</a></li><li><a href="#">About Us</a></li><li><a href="#">Collections</a></li><li><a href="#">Showroom</a></li><li><a href="#">Contact Us</a></li></ul>		</nav>
@@ -310,5 +511,5 @@
 		<noscript><p><a href="#">Browse Collections</a></p></noscript>
 	</section>
 </div>
-<script>window.GT_V2={aiScript:"../assets/js/ai.js"};</script><script defer src="../assets/js/theme.js"></script></body>
+<script>window.GT_V2={aiScript:"../assets/js/ai.js",toolsScript:"../assets/js/tools.js",contactUrl:"#",collectionsUrl:"#"};</script><script defer src="../assets/js/theme.js"></script></body>
 </html>

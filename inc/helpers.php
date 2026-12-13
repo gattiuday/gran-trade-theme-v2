@@ -193,6 +193,50 @@ function grantrade_v2_hero_image() {
 	return $hero;
 }
 
+
+/**
+ * Cinematic hero slides: staff hero photo first (the only preloaded image),
+ * then real family photography. Later slides carry no src in markup, so
+ * they cost nothing until the deferred script is idle.
+ */
+function grantrade_v2_hero_slides() {
+	$slides = array( array( 'image' => grantrade_v2_hero_image(), 'label' => __( 'Carlstadt slab yard', 'grantrade' ) ) );
+	foreach ( array( 'quartzite', 'marble', 'granite', 'quartz' ) as $slug ) {
+		$image = grantrade_v2_family_image( $slug );
+		$seen  = false;
+		foreach ( $slides as $slide ) { if ( $slide['image'] === $image ) { $seen = true; break; } }
+		if ( ! $seen && count( $slides ) < 4 ) {
+			$slides[] = array( 'image' => $image, 'label' => grantrade_v2_live_families()[ $slug ] );
+		}
+	}
+	return $slides;
+}
+
+/**
+ * Curated edits built only from recorded catalog meta. An edit appears
+ * only when real slabs match it; its photo and count are those slabs'.
+ * No stock, price or claim is ever invented here.
+ */
+function grantrade_v2_curated_edits() {
+	$candidates = array(
+		array( 'title' => __( 'The polished edit', 'grantrade' ), 'note' => __( 'High-shine surfaces, recorded finish by finish.', 'grantrade' ), 'args' => array( 'finish' => 'Polished' ) ),
+		array( 'title' => __( 'Three-centimetre stone', 'grantrade' ), 'note' => __( 'Full-thickness slabs for counters and islands.', 'grantrade' ), 'args' => array( 'thickness' => '3 cm' ) ),
+		array( 'title' => __( 'Quiet, honed stone', 'grantrade' ), 'note' => __( 'Matte finishes with a softer hand.', 'grantrade' ), 'args' => array( 'finish' => 'Honed' ) ),
+		array( 'title' => __( 'Light stone', 'grantrade' ), 'note' => __( 'Pale slabs, as recorded in the catalog.', 'grantrade' ), 'args' => array( 'color' => 'white' ) ),
+		array( 'title' => __( 'Dark stone', 'grantrade' ), 'note' => __( 'Deep, dramatic slabs from the live catalog.', 'grantrade' ), 'args' => array( 'color' => 'black' ) ),
+	);
+	$edits = array();
+	foreach ( $candidates as $candidate ) {
+		$matches = grantrade_v2_filter_catalog( $candidate['args'] );
+		if ( $matches && count( $edits ) < 3 ) {
+			$candidate['count'] = count( $matches );
+			$candidate['image'] = $matches[0]['image1'];
+			$edits[] = $candidate;
+		}
+	}
+	return $edits;
+}
+
 /** Only the fields browser save/compare needs (no descriptions in HTML). */
 function grantrade_v2_card_data( $s ) {
 	return array_intersect_key( $s, array_flip( array( 'id','name','categoryLabel','gtNumber','lotNumber','thickness','size','finish','origin','image1','permalink' ) ) );

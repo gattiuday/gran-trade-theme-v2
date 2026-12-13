@@ -1,5 +1,12 @@
 # Changelog
 
+## 2.2.0 — 2026-12-13 (modern premium, not deployed to live site)
+- Original Gran Trade design at premium stone-brand level, inspiration only: no other company's code, copy, photos, video, logos or layout.
+- Modern 2026 system: sticky glass header, materials mega menu, prominent search, clean sans with serif display, big spacing, rounded cards, pill controls, smooth micro-interactions, dark cinematic hero and light clean sections.
+- Cinematic crossfade/Ken Burns hero from Gran Trade's own photos (first photo only in critical path, pause + reduced-motion safe, optional staff-uploaded hero video).
+- Editorial shop-by-material, new-arrivals rail from real publish dates, curated edits only from recorded catalog meta, design tools (stone assistant, compare 4, project board, samples/holds, lazy square-foot/slab calculator), trade steps and schedule-a-visit. No fake projects, reviews, stock or prices.
+- Preview clearly labelled sample cards; live WordPress shows the real catalog.
+
 ## 2.1.0 — 2026-12-13 (clean + fast, not deployed)
 - Very fast without touching photo quality: cached/memoized catalog and index, bulk-primed cold query, 1 CSS + 1 deferred JS, system fonts, AI on first open, one hero preload, WebP theme fallbacks, trimmed WordPress bloat. See PERFORMANCE.md for measurements.
 - Old mistakes ignored/removed: no Elementor/HFE takeover, old menus/theme mods, file manager/custom-code remnants, duplicate categories or yard section. Only slab/meta/media data compatibility kept; old content untouched.

@@ -44,6 +44,11 @@ function grantrade_customize_register( $wp_customize ) {
 			'default' => 'A premier distributor of architectural stones. Gran Trade imports natural quartzite, fine marble, durable granite, and engineered quartz from trusted quarries worldwide, stocked and ready at our Carlstadt, New Jersey warehouse.',
 			'type'    => 'textarea',
 		),
+		'gt_hero_video'    => array(
+			'label'   => __( 'Hero Video URL (your own uploaded MP4/WebM, optional)', 'grantrade' ),
+			'default' => '',
+			'type'    => 'url',
+		),
 		'gt_address_line1' => array(
 			'label'   => __( 'Warehouse Street Address', 'grantrade' ),
 			'default' => '178 Commerce Road',

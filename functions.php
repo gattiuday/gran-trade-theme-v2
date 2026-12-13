@@ -10,7 +10,7 @@ if ( ! defined( 'ABSPATH' ) ) {
 	exit;
 }
 
-define( 'GRANTRADE_VERSION', '2.1.0' );
+define( 'GRANTRADE_VERSION', '2.2.0' );
 
 require_once get_template_directory() . '/inc/security.php';
 require_once get_template_directory() . '/inc/helpers.php';
@@ -36,6 +36,7 @@ function grantrade_v2_enqueue() {
 		'contactUrl'   => grantrade_get_page_url( 'contact' ),
 		'collectionsUrl' => grantrade_get_page_url( 'collections' ),
 		'aiScript'     => $uri . '/assets/js/ai.js?ver=' . GRANTRADE_VERSION,
+		'toolsScript'  => $uri . '/assets/js/tools.js?ver=' . GRANTRADE_VERSION,
 	) );
 }
 add_action( 'wp_enqueue_scripts', 'grantrade_v2_enqueue' );

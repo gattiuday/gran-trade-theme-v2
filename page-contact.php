@@ -14,6 +14,7 @@ if ( ! $gt_stones && $gt_q( 'stone' ) ) {
 	if ( $gt_q( 'gt' ) ) { $gt_stones .= ' · ' . $gt_q( 'gt' ); }
 	if ( $gt_q( 'lot' ) ) { $gt_stones .= ' · Lot ' . $gt_q( 'lot' ); }
 }
+$gt_inquiry = in_array( $gt_q( 'inquiry' ), array( 'hold', 'sample', 'staging', 'trade-account', 'monuments', 'general' ), true ) ? $gt_q( 'inquiry' ) : 'hold';
 $gt_wpforms = absint( grantrade_get_page_field( $gt_page_id, '_gt_wpforms_id', '' ) );
 ?>
 <section class="gt-pagehead"><div class="gt-wrap">
@@ -56,12 +57,12 @@ $gt_wpforms = absint( grantrade_get_page_field( $gt_page_id, '_gt_wpforms_id', '
 			</div>
 			<div><label for="inquiryType"><?php esc_html_e( 'Inquiry type *', 'grantrade' ); ?></label>
 			<select id="inquiryType" name="inquiryType" required>
-				<option value="hold"><?php esc_html_e( 'Check slab availability & place hold', 'grantrade' ); ?></option>
-				<option value="sample"><?php esc_html_e( 'Request a sample', 'grantrade' ); ?></option>
-				<option value="staging"><?php esc_html_e( 'Plan crane staging for client visit', 'grantrade' ); ?></option>
-				<option value="trade-account"><?php esc_html_e( 'Fabricator / trade account', 'grantrade' ); ?></option>
-				<option value="monuments"><?php esc_html_e( 'Monument inventory', 'grantrade' ); ?></option>
-				<option value="general"><?php esc_html_e( 'General stone question', 'grantrade' ); ?></option>
+				<option value="hold"<?php selected( $gt_inquiry, 'hold' ); ?>><?php esc_html_e( 'Check slab availability & place hold', 'grantrade' ); ?></option>
+				<option value="sample"<?php selected( $gt_inquiry, 'sample' ); ?>><?php esc_html_e( 'Request a sample', 'grantrade' ); ?></option>
+				<option value="staging"<?php selected( $gt_inquiry, 'staging' ); ?>><?php esc_html_e( 'Plan crane staging for client visit', 'grantrade' ); ?></option>
+				<option value="trade-account"<?php selected( $gt_inquiry, 'trade-account' ); ?>><?php esc_html_e( 'Fabricator / trade account', 'grantrade' ); ?></option>
+				<option value="monuments"<?php selected( $gt_inquiry, 'monuments' ); ?>><?php esc_html_e( 'Monument inventory', 'grantrade' ); ?></option>
+				<option value="general"<?php selected( $gt_inquiry, 'general' ); ?>><?php esc_html_e( 'General stone question', 'grantrade' ); ?></option>
 			</select></div>
 			<div><label for="stonesOfInterest"><?php esc_html_e( 'Stones of interest / lot numbers', 'grantrade' ); ?></label>
 			<input id="stonesOfInterest" name="stonesOfInterest" value="<?php echo esc_attr( $gt_stones ); ?>" /></div>

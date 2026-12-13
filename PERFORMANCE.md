@@ -1,4 +1,4 @@
-# Performance — Gran Trade V2 (2.1.0, 2026-12-13)
+# Performance — Gran Trade V2 (2.2.0, 2026-12-13)
 
 Rule: **slab main photos and thumbnails stay full originals.** No resized or
 blurred catalog pictures. Speed comes from architecture.
@@ -40,6 +40,17 @@ Static preview, Playwright Chromium, file:// (no network/hosting):
   search/filter 0.237 ms/call, AI retrieval 1.230 ms/call (200-call average).
 - php -l all PHP, node --check all JS, stub harness passed.
 
+### 2.2.0 modern premium (local static preview)
+- Initial load: 1,094,305 bytes, 12 requests (2.1.0: 1,064,338 — about +2.8%
+  for cinematic hero, mega menu, rail, curated edits and tools). Only the
+  first hero photo has a src/preload; later slides load when idle.
+- CSS 32,823 B (7,545 gzip), initial JS 12,246 B (3,984 gzip); assistant
+  2,851 B and calculator 1,703 B load only on use/sight. Still 1 CSS +
+  1 deferred vanilla JS up front, system fonts, full-original slab photos.
+- Playwright 1440/375/330 px: 0 console errors, 0 visible broken images,
+  no horizontal overflow; mega menu, hero dots/pause, calculator
+  (96x42 in + 15% waste = 32.2 sq ft), save/compare verified.
+
 ## Still needs staging (not claimed)
 Real TTFB/LCP/CLS with the actual 424 full-original photos, database and
 hosting; Super Cache/Sucuri/Autoptimize together; cold vs warm transient;
@@ -59,5 +70,5 @@ compression/resizing for slab photos.
 - [x] Cut-off mobile tabs/filters — tabs wrap, filters one column; 330/375 px no overflow.
 - [x] Missing lot in inquiry — slab + GT + lot prefill (harness). Follow & Reviews on Contact — absent (harness).
 - [x] Blurry resized catalog pictures — full originals for main and thumbnails.
-- [x] Stale-cache mismatch — GRANTRADE_VERSION = style.css = 2.1.0, versioned assets.
+- [x] Stale-cache mismatch — GRANTRADE_VERSION = style.css = 2.2.0, versioned assets.
 - Kept compatibility: 424 slabs, meta, media, taxonomy data, inquiry storage only.
